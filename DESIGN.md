@@ -23,7 +23,7 @@ typography:
   display: { family: "Bodoni Moda", weights: [600, 800], italic: 500 }   # the phrase, names, the promise
   text:    { family: "Hanken Grotesk", weights: [400, 500, 600] }          # interpreter feed, handle, sentences
   mono:    { family: "JetBrains Mono", weights: [500, 700] }               # channel numbers ONLY (01 ENG, CH 02 · FRA)
-  scale_1080: { phrase: "180 (132 when > 13 chars)", name: 124, promise: 104, feed: 72, sentence: 48, label: 39, channel: 33 }
+  scale_1080: { phrase: "up to 180, auto-fit to one line within 868 px", name: 124, promise: 104, feed: 72, sentence: 48, label: 39, channel: 33 }
 
 motion:
   ease: "cubic-bezier(0.16, 1, 0.3, 1)"
@@ -46,7 +46,7 @@ logo:
 ## 2. Components
 | Component | Spec |
 |---|---|
-| ON AIR lamp | Steady red dot + `ON AIR` (mono 700, tracking .14em). Never pulses. Top-right. |
+| ON AIR lamp | Steady red dot + `ON AIR` (mono 700, tracking .14em). Never pulses. Top-right, ending at x 940. |
 | Identity | Logo (102 px at 1080) + `mr_polyglot23 · N° 002` in sand. Top-left. |
 | Live line | 5-bar gold voice meter + "Live on channel 3 · Español" (Hanken 500, gold). |
 | Spoken phrase | Bodoni Moda 800, cream, never all-caps; keyword in Bodoni italic 500 gold with a 9 px gold underline. |
@@ -79,7 +79,7 @@ logo:
 - Voices: ElevenLabs clones (English, Español, Français). Phrase in its language first, then the English translation. Voices ≈ −13 dB speech; music ducks ~12 dB under voices.
 
 ## 7. Platforms & safe zones
-9:16 1080×1920 — text within x 72–1008, y 220–1500. Reels / TikTok / Shorts / YouTube / 𝕏 use the booth theme; LinkedIn uses paper.
+9:16 1080×1920 — all text and the channel rail within **x 72–940, y 220–1500** (the right edge is reserved for TikTok / Reels / Shorts like-comment-share buttons). The phrase auto-sizes to stay on one line inside that width. Decorative voice ribbons may run full-bleed below y 1500. Reels / TikTok / Shorts / YouTube / 𝕏 use the booth theme; LinkedIn uses paper.
 
 ## 8. Files
 - Remotion templates: `D:\Mr.Polyglot\mr_polyglot23 Remotion Templates\mr-polyglot-templates` (`src/brand.ts` holds these tokens).
