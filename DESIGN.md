@@ -2,8 +2,8 @@
 name: Mr. Polyglot
 handle: "@mr_polyglot23"
 owner: Sumeru Paul
-version: 3.0
-updated: 2026-10-28
+version: 3.1
+updated: 2026-12-16
 tagline: "Speak first. Study second."
 mission: "Inspire language learners, demonstrate real-world multilingual communication, and build a profitable educational business around speaking languages."
 platforms: ["𝕏", LinkedIn, Instagram, Facebook, TikTok, YouTube, Notion]
@@ -14,30 +14,26 @@ languages:
 # ── COLOR ───────────────────────────────────────────────
 colors:
   core:                     # the tight five — use these first
-    bronze:     "#6E5E46"   # Mr. Polyglot bronze, sampled from the wordmark (brand color)
-    oxblood:    "#8A3B2E"   # main accent on light grounds
-    ink:        "#1B1916"   # main text
-    paper:      "#F3EFE6"   # main light ground
+    warm-grey:   "#5C5346"   # small labels, languages line, secondary text on light
+    lacquer-red: "#A8261C"   # the one accent on light grounds
+    ink:         "#0D0C0B"   # main text
+    paper:       "#FAF5EA"   # ivory, main light ground
     sand:       "#C9BCA0"   # rules, borders, dividers
   dark:
-    near-black: "#14120F"   # dark slide / video ground
-    dark-brown: "#2A241C"   # dark panels
-    gold:       "#C9A96A"   # accent on dark grounds only (numbers, rules, highlights)
-    cream:      "#F4EFE6"   # large numbers / titles on dark
+    near-black: "#0D0C0B"   # dark slide / video ground, clean black with no brown
+    soft-black: "#25221D"   # dark panels, map on dark
+    gold:       "#D9B262"   # taken from the gold logo; accent on dark grounds only
+    cream:      "#FAF5EA"   # large numbers / titles on dark
     light-sand: "#E6DCCB"   # labels & subtitles on dark
   text:
-    warm-grey:      "#4A453D"   # secondary text
     body-grey:      "#33302A"   # long-form body (Field Manual)
-    bronze-brown:   "#7A6A4F"   # small labels, metadata (min. size for captions on paper)
-    deep-bronze:    "#574A35"   # emphasised labels
-    taupe:          "#8C8273"   # languages line, large captions only (≥ 24 px)
-    muted-taupe:    "#8F8577"   # captions on dark / ≥ 24 px on light
     cover-ink:      "#1F1B16"   # Notion cover titles
   surfaces:
-    light-paper: "#FAF7F1"      # cards, panels
+    light-paper: "#FFFCF5"      # cards, panels
+    map-light:   "#EDE3CE"      # flat-Earth map on ivory
     white:       "#FFFFFF"
     hairline:    "#D9D2C5"      # frames
-    sticky:      "rgba(243,239,230,0.94)"   # sticky header on paper
+    sticky:      "rgba(250,245,234,0.94)"   # sticky header on paper
   tints:
     sand: ["#E3DCCF", "#EDE6D8", "#E7E1D3", "#F0EADC", "#DCCFB4", "#E4D7BC"]   # panels, table rows, hairlines
     warm: ["#FBF6EC", "#F6DCC8", "#F0C9A8"]                                    # cream & peach highlights
@@ -73,7 +69,7 @@ tools:   [Adobe Photoshop, Adobe Illustrator, Adobe Premiere Pro, Adobe After Ef
 
 The single source of truth for how **@mr_polyglot23** looks, sounds, is produced and is sold across every platform. Built from the live brand assets — the wordmark, the Polyglot deck, the Field Manual page and the Notion cover & section banners. Feed this file to any designer, editor, template or AI tool before it makes anything for the brand.
 
-**The look in one line:** a warm, editorial field journal — paper, ink and bronze, serif italics, tracked monospace — the feel of a well-travelled linguist's notebook, not a gamified app.
+**The look in one line:** a warm, editorial field journal — ivory, black and one clear red, serif italics, tracked monospace — the feel of a well-travelled linguist's notebook, not a gamified app.
 
 ---
 
@@ -90,16 +86,16 @@ The single source of truth for how **@mr_polyglot23** looks, sounds, is produced
 
 ### Wordmark lockup
 ```
-Sumeru Paul's            ← Instrument Serif, Italic 400 · bronze #6E5E46 (or ink)
-mr_polyglot23            ← Space Grotesk, Light 300 · tracking −0.025em · ink #1B1916
-E N G | F R A | E S P | D E U   ← JetBrains Mono, Regular 400 · tracking 0.42em · taupe #8C8273
+Sumeru Paul's            ← Instrument Serif, Italic 400 · warm grey #5C5346 (or ink)
+mr_polyglot23            ← Space Grotesk, Light 300 · tracking −0.025em · ink #0D0C0B
+E N G | F R A | E S P | D E U   ← JetBrains Mono, Regular 400 · tracking 0.42em · warm grey #5C5346
 ```
 - Clear space = the cap height of "mr_polyglot23" on all sides.
-- Reversed: cream `#F4EFE6` serif + handle, light-sand `#E6DCCB` languages line on near-black `#14120F`.
-- Never set the handle bold, never swap the serif for a sans, never recolor the wordmark outside bronze / ink / cream.
+- Reversed: cream `#FAF5EA` serif + handle, light-sand `#E6DCCB` languages line on near-black `#0D0C0B`.
+- Never set the handle bold, never swap the serif for a sans, never recolor the wordmark outside warm grey / ink / cream.
 - The languages line grows with the brand: add `ITA`, `RU`, `AR`, `ZH` in the same order they are launched.
 
-**Credential strip:** IBM Plex Mono / JetBrains Mono 400, tracking 0.18em, bronze-brown `#7A6A4F`: `SAICE · DELF B1 · DELF B2 · CERVANTES A2 · DEU SELF-TAUGHT`. Used on About slides, landing pages, course covers and banners — never on content frames.
+**Credential strip:** IBM Plex Mono / JetBrains Mono 400, tracking 0.18em, warm grey `#5C5346`: `SAICE · DELF B1 · DELF B2 · CERVANTES A2 · DEU SELF-TAUGHT`. Used on About slides, landing pages, course covers and banners — never on content frames.
 
 ---
 
@@ -141,7 +137,7 @@ Language learners · aspiring polyglots · students · young professionals · tr
 
 1. **The language is the hero.** Every visual centres a spoken line, a word, or a face mid-conversation.
 2. **Show the language.** Every piece carries the tracked languages line with the active language marked.
-3. **Quiet page, one warm accent.** Paper and ink do the work; oxblood (light) or gold (dark) marks the one thing that matters.
+3. **Quiet page, one warm accent.** Paper and ink do the work; lacquer red (light) or gold (dark) marks the one thing that matters.
 4. **Value before promotion.** Teach on the frame; sell in the caption or the last slide.
 5. **Authentic over polished.** Real footage, real reactions; the system adds the polish.
 
@@ -166,32 +162,34 @@ Language learners · aspiring polyglots · students · young professionals · tr
 ### The tight five (default for everything)
 | Token | Hex | Role |
 |---|---|---|
-| `bronze` | `#6E5E46` | Brand color — wordmark, section numbers, key labels |
-| `oxblood` | `#8A3B2E` | The accent on light grounds — highlights, underlines, CTA fill, active language |
-| `ink` | `#1B1916` | Main text |
-| `paper` | `#F3EFE6` | Main light ground |
+| `warm-grey` | `#5C5346` | Small labels, languages line, secondary text |
+| `lacquer-red` | `#A8261C` | The accent on light grounds — highlights, underlines, CTA fill, active language |
+| `ink` | `#0D0C0B` | Main text |
+| `paper` | `#FAF5EA` | Main light ground |
 | `sand` | `#C9BCA0` | Rules, borders, dividers |
 
 ### Dark mode set
 | Token | Hex | Role |
 |---|---|---|
-| `near-black` | `#14120F` | Dark slide, Reel and thumbnail ground |
-| `dark-brown` | `#2A241C` | Panels on dark |
-| `gold` | `#C9A96A` | The accent on dark only — numbers, rules, active word |
-| `cream` | `#F4EFE6` | Titles and big numbers on dark |
+| `near-black` | `#0D0C0B` | Dark slide, Reel and thumbnail ground |
+| `soft-black` | `#25221D` | Panels and the map on dark |
+| `gold` | `#D9B262` | The accent on dark only — numbers, rules, active word |
+| `cream` | `#FAF5EA` | Titles and big numbers on dark |
 | `light-sand` | `#E6DCCB` | Labels and subtitles on dark |
 
 ### Text & surfaces
-`warm-grey #4A453D` secondary · `body-grey #33302A` long-form body · `bronze-brown #7A6A4F` small labels · `deep-bronze #574A35` emphasised labels · `taupe #8C8273` languages line (≥ 24 px or as decoration) · `muted-taupe #8F8577` captions · `cover-ink #1F1B16` Notion titles · `light-paper #FAF7F1` cards · `white #FFFFFF` · `hairline #D9D2C5` frames · sticky header `rgba(243,239,230,0.94)`.
+`warm-grey #5C5346` secondary text, labels, languages line · `body-grey #33302A` long-form body · `cover-ink #1F1B16` Notion titles · `light-paper #FFFCF5` cards · `map-light #EDE3CE` map on ivory · `white #FFFFFF` · `hairline #D9D2C5` rules · sticky header `rgba(250,245,234,0.94)`.
 
 **Tints:** sand `#E3DCCF #EDE6D8 #E7E1D3 #F0EADC #DCCFB4 #E4D7BC` for panels, table rows, hairlines · warm `#FBF6EC #F6DCC8 #F0C9A8` for highlighted phrases and callouts.
 
 ### Rules
-- 70 / 25 / 5 — ground / text / accent. One accent moment per frame.
-- **Oxblood on light, gold on dark.** Never gold text on paper (fails contrast), never oxblood on near-black.
-- Text on oxblood = white or paper. Text on gold = near-black.
-- Contrast on paper: ink 15:1 · warm-grey 8:1 · oxblood 6.6:1 · bronze 5.4:1 · bronze-brown 4.6:1 · taupe 3.3:1 (large text only).
-- Languages are distinguished by **type, not color**: the active code in oxblood/gold, the others in taupe/light-sand. No per-language rainbow, no flags.
+- **Golden split, about 62 / 24 / 14:** the ground leads, the second colour supports, and the accent takes at most 14%. On text-only posts the accent is one phrase. One accent moment per frame.
+- **Two colours set the mood, the third gives personality:** ivory and black, then lacquer red. On black, gold takes that role.
+- The gold logo keeps its own colours. On ivory it carries its black drop shadow. Never make a flat or one-colour version.
+- **Lacquer red on light, gold on dark.** Never gold text on paper (fails contrast), never lacquer red on near-black.
+- Text on lacquer red = white or paper. Text on gold = near-black.
+- Contrast on paper: ink 18:1 · warm-grey 6.9:1 · lacquer red 6.5:1. Gold on near-black 9.8:1. White on lacquer red 7.1:1.
+- Languages are distinguished by **type, not color**: the active code in lacquer red/gold, the others in warm grey/light-sand. No per-language rainbow, no flags.
 
 ---
 
@@ -223,10 +221,10 @@ Language learners · aspiring polyglots · students · young professionals · tr
 
 ### The Translation Stack (signature component)
 ```
-E N G | F R A | E S P | D E U   ← mono line; active code in oxblood (light) / gold (dark)
+E N G | F R A | E S P | D E U   ← mono line; active code in lacquer red (light) / gold (dark)
 « On y va ? »                    ← Instrument Serif 400, key word in italic
 Shall we go?                     ← Space Grotesk 300, muted
-────────                         ← 3 px oxblood/gold underline under the key word
+────────                         ← 3 px lacquer red/gold underline under the key word
 ```
 
 ---
@@ -238,7 +236,7 @@ Shall we go?                     ← Space Grotesk 300, muted
 - **Editorial frame:** a 1 px `hairline #D9D2C5` inset frame 32 px from the edge on covers and banners (as on the Notion cover).
 - Corners nearly square: tag 2 · card 4 · video frame 12 · pill 999 (CTA only).
 - Corner system: series label (mono, top-left) · slide counter `03 / 10` (mono, top-right) · handle `mr_polyglot23` (Space Grotesk 300, bottom-left) · languages line (bottom-right or under the title).
-- Big section numbers: Instrument Serif, cream on dark / bronze on paper, 144–240 px.
+- Big section numbers: Instrument Serif, cream on dark / ink on paper, 144–240 px.
 
 ---
 
@@ -272,9 +270,9 @@ Shall we go?                     ← Space Grotesk 300, muted
 | Pillar | Ground | Accent | Series label | Visual signature |
 |---|---|---|---|---|
 | 1 · Video Interactions (native speakers, exchanges, OmeTV, MiniChat) — **primary growth** | `near-black` | gold | `LIVE CONVO · FRA → ENG` | Split-screen in a 12 px frame; Translation Stack lower third; reaction freeze-frame thumbnails |
-| 2 · Daily Speaking Challenges | `paper` | oxblood | `DAY 017 · SPEAK` | Huge Instrument Serif day number in bronze; one phrase in 3 languages; "Say it out loud" |
-| 3 · Docuseries & Vlogs | `light-paper` + photo | bronze | `FIELD NOTES · EP 03` | Field-journal layout: full-bleed photo, serif italic caption, mono coordinates, sand hairlines |
-| 4 · Fitness & Personality (< 10%) | `dark-brown` | gold | `DISCIPLINE` | Monochrome warm footage, one gold stat |
+| 2 · Daily Speaking Challenges | `paper` | lacquer red | `DAY 017 · SPEAK` | Huge Instrument Serif day number in ink; one phrase in 3 languages; "Say it out loud" |
+| 3 · Docuseries & Vlogs | `light-paper` + photo | lacquer red | `FIELD NOTES · EP 03` | Field-journal layout: full-bleed photo, serif italic caption, mono coordinates, sand hairlines |
+| 4 · Fitness & Personality (< 10%) | `soft-black` | gold | `DISCIPLINE` | Monochrome warm footage, one gold stat |
 
 | Type | Formats | Template |
 |---|---|---|
@@ -287,25 +285,25 @@ Shall we go?                     ← Space Grotesk 300, muted
 
 ## 10. Components
 
-- **Languages line** — JetBrains Mono 400, tracking 0.42em, `ENG | FRA | ESP | DEU`; taupe / light-sand, active code oxblood / gold.
+- **Languages line** — JetBrains Mono 400, tracking 0.42em, `ENG | FRA | ESP | DEU`; warm grey / light-sand, active code lacquer red / gold.
 - **Hook card** — Instrument Serif, ≤ 9 words, one italic word, 3 px accent underline.
 - **Translation Stack** — §6.
 - **Phrase card** — 1080×1350 paper; one phrase in up to 4 languages separated by sand hairlines, mono code beside each.
-- **Day counter** — `DAY` in mono + number in Instrument Serif 200 px, bronze.
+- **Day counter** — `DAY` in mono + number in Instrument Serif 200 px, ink.
 - **Lower third** — near-black at 88%, 4 px radius, languages line + spoken line (serif) + translation (Space Grotesk 300); 220 ms rise, 150 ms fade.
 - **Subtitles** — Space Grotesk 500, 60 px on 1080×1920, cream with 6 px near-black shadow at 60%; active word in gold; max 2 lines, 32 characters.
-- **CTA pill** — oxblood fill + white text (light) / gold fill + near-black text (dark).
-- **Section number** — Instrument Serif 144–240 px, cream on dark / bronze on paper.
+- **CTA pill** — lacquer red fill + white text (light) / gold fill + near-black text (dark).
+- **Section number** — Instrument Serif 144–240 px, cream on dark / ink on paper.
 - **Credential strip** — §1.
-- **Sticky header (web)** — `rgba(243,239,230,0.94)` + 1 px sand bottom rule.
+- **Sticky header (web)** — `rgba(250,245,234,0.94)` + 1 px sand bottom rule.
 
 ---
 
 ## 11. Imagery & motion
 
-- **Photography:** natural light, warm grade (lift shadows toward `#2A241C`, highlights toward `#FBF6EC`), real places, real people mid-sentence.
+- **Photography:** natural light, warm grade (lift shadows toward `#25221D`, highlights toward `#FBF6EC`), real places, real people mid-sentence.
 - **Thumbnails:** one face, readable expression, ≤ 4 words in Instrument Serif, gold accent on near-black or darkened footage (45% near-black overlay).
-- **Icons:** 1.5 px stroke, square-ish caps, ink or bronze. No emoji in designed graphics.
+- **Icons:** 1.5 px stroke, square-ish caps, ink or warm grey. No emoji in designed graphics.
 - **Motion:** calm and precise, 150–320 ms ease-out; serif lines fade-rise word by word; accent underline draws left → right.
 - **Avoid:** saturated brights, neon, gradients, glitter, clip-art globes, flags as wallpaper, rounded "app" cards.
 
@@ -318,7 +316,7 @@ Shall we go?                     ← Space Grotesk 300, muted
 ### Photoshop
 - Artboard presets for every §8 size, named `MP_<platform>_<format>`.
 - Warm-grade adjustment group `MP_Grade` (Curves + Color Balance toward the palette) saved as a preset.
-- Thumbnail action: subject select → 45% `#14120F` overlay → serif hook → gold underline.
+- Thumbnail action: subject select → 45% `#0D0C0B` overlay → serif hook → gold underline.
 - Export PNG-24 sRGB (graphics), JPG 85% (photo covers).
 
 ### Illustrator
@@ -362,12 +360,12 @@ Shall we go?                     ← Space Grotesk 300, muted
 |---|---|
 | Lead magnets, guides, ebooks, Field Manual | Editorial trio; paper; Newsreader titles; IBM Plex Mono chapter numbers |
 | Notion templates | Notion cover style; 3 screenshots in 12 px hairline frames |
-| Digital products / resources | Product card: languages line + outcome headline + oxblood CTA |
+| Digital products / resources | Product card: languages line + outcome headline + lacquer red CTA |
 | Membership / community | Near-black ground, gold `MEMBER · 2026` mono badge, monthly challenge covers |
 | Coaching / workshops / speaking programs | Paper landing hero with wordmark lockup + credential strip; time zone in mono |
-| Courses | Module covers with big serif numbers `01–12` in bronze |
-| Landing pages | Max width 1120 px, Space Grotesk 18 px body, Translation Stack hero, sticky paper header, one oxblood CTA per screen, testimonials only from real students with permission |
-| Newsletter | Editorial trio, single column 640 px, mono section labels, oxblood links |
+| Courses | Module covers with big serif numbers `01–12` in ink |
+| Landing pages | Max width 1120 px, Space Grotesk 18 px body, Translation Stack hero, sticky paper header, one lacquer red CTA per screen, testimonials only from real students with permission |
+| Newsletter | Editorial trio, single column 640 px, mono section labels, lacquer red links |
 | Future SaaS | Same tokens; paper/light-paper surfaces, languages line as filter |
 
 Every surface carries a UTM-tagged link and a lead-capture CTA; track sign-ups per pillar in Notion.
@@ -378,10 +376,10 @@ Every surface carries a UTM-tagged link and a lead-capture CTA; track sign-ups p
 
 - [ ] Languages line present, active language marked
 - [ ] Target line + translation both visible
-- [ ] One accent moment — oxblood on light, gold on dark
+- [ ] One accent moment — lacquer red on light, gold on dark
 - [ ] Correct trio (brand vs editorial), never mixed
 - [ ] Text inside safe zone, correct canvas preset
-- [ ] ≤ 3 sizes, contrast ≥ 4.5:1 (taupe only ≥ 24 px)
+- [ ] ≤ 3 sizes, contrast ≥ 4.5:1
 - [ ] Handle `mr_polyglot23` + series label placed
 - [ ] Diacritics/scripts render correctly; punctuation per language
 - [ ] Goal tagged in Notion
