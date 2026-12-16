@@ -2,7 +2,7 @@
 name: Mr. Polyglot
 handle: "@mr_polyglot23"
 owner: Sumeru Paul
-version: 3.1
+version: 3.1.1
 updated: 2026-12-16
 tagline: "Speak first. Study second."
 mission: "Inspire language learners, demonstrate real-world multilingual communication, and build a profitable educational business around speaking languages."
@@ -25,6 +25,10 @@ colors:
     gold:       "#D9B262"   # taken from the gold logo; accent on dark grounds only
     cream:      "#FAF5EA"   # large numbers / titles on dark
     light-sand: "#E6DCCB"   # labels & subtitles on dark
+  reserve:                  # ready, not in everyday use
+    seal-blue:  "#DBF2FC"   # guest background only; primary colours stay lacquer red, gold and black
+    map-blue:   "#C3E3F2"   # flat-Earth map on seal blue
+    slate:      "#3E4A50"   # small labels on seal blue
   text:
     body-grey:      "#33302A"   # long-form body (Field Manual)
     cover-ink:      "#1F1B16"   # Notion cover titles
@@ -176,6 +180,19 @@ Language learners · aspiring polyglots · students · young professionals · tr
 | `gold` | `#D9B262` | The accent on dark only — numbers, rules, active word |
 | `cream` | `#FAF5EA` | Titles and big numbers on dark |
 | `light-sand` | `#E6DCCB` | Labels and subtitles on dark |
+
+### Reserve color: Seal Blue
+The primary colors are **lacquer red, gold and black**, on ivory. Seal Blue is kept ready for when a piece needs a change of air. It is not part of the everyday set.
+
+| Token | Hex | Role |
+|---|---|---|
+| `seal-blue` | `#DBF2FC` | Guest background for a single carousel slide, post or special series |
+| `map-blue` | `#C3E3F2` | The map on Seal Blue |
+| `slate` | `#3E4A50` | Small labels on Seal Blue |
+
+- Ink text and a lacquer red accent on it. Never gold text, navy or pink.
+- Never on banners, profile pictures, playbook covers or the logo. The gold logo keeps its black drop shadow on it.
+- Contrast on Seal Blue: ink 16.9:1 · lacquer red 6.1:1 · slate 7.9:1.
 
 ### Text & surfaces
 `warm-grey #5C5346` secondary text, labels, languages line · `body-grey #33302A` long-form body · `cover-ink #1F1B16` Notion titles · `light-paper #FFFCF5` cards · `map-light #EDE3CE` map on ivory · `white #FFFFFF` · `hairline #D9D2C5` rules · sticky header `rgba(250,245,234,0.94)`.

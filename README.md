@@ -22,6 +22,7 @@ Palette since 16 December 2026: **Ivory and Lacquer Red** (v3.1).
 
 - **Core colors:** ivory `#FAF5EA` · black `#0D0C0B` · lacquer red `#A8261C` · warm grey `#5C5346` · sand `#C9BCA0`
 - **Dark set:** black `#0D0C0B` · soft black `#25221D` · logo gold `#D9B262` · ivory `#FAF5EA` · light sand `#E6DCCB`
+- **In reserve:** seal blue `#DBF2FC`, a guest background only. The primary colors stay lacquer red, gold and black.
 - **Split:** about 62% ground, 24% second colour, 14% accent
 - **Brand type:** Instrument Serif · Space Grotesk · JetBrains Mono
 - **Editorial type:** Newsreader · IBM Plex Sans · IBM Plex Mono
