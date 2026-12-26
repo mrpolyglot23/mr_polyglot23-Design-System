@@ -2,8 +2,8 @@
 name: Mr. Polyglot
 handle: "@mr_polyglot23"
 owner: Sumeru Paul
-version: 3.1.1
-updated: 2026-12-16
+version: 3.2.0
+updated: 2026-12-26
 tagline: "Speak first. Study second."
 mission: "Inspire language learners, demonstrate real-world multilingual communication, and build a profitable educational business around speaking languages."
 platforms: ["𝕏", LinkedIn, Instagram, Facebook, TikTok, YouTube, Notion]
@@ -25,6 +25,13 @@ colors:
     gold:       "#D9B262"   # taken from the gold logo; accent on dark grounds only
     cream:      "#FAF5EA"   # large numbers / titles on dark
     light-sand: "#E6DCCB"   # labels & subtitles on dark
+  title:
+    black-cherry: "#400F0B"   # first title line on ivory cards and carousels (lacquer red x 0.382)
+  infographic:              # data and language families only
+    persimmon:       "#C93A14"   # Latin side, on ivory
+    persimmon-dark:  "#E8602F"   # Latin side, on black
+    blue-teal:       "#007E9E"   # Germanic side, on ivory
+    blue-teal-dark:  "#1E9DBA"   # Germanic side, on black
   reserve:                  # ready, not in everyday use
     seal-blue:  "#DBF2FC"   # guest background only; primary colours stay lacquer red, gold and black
     map-blue:   "#C3E3F2"   # flat-Earth map on seal blue
@@ -181,6 +188,20 @@ Language learners · aspiring polyglots · students · young professionals · tr
 | `cream` | `#FAF5EA` | Titles and big numbers on dark |
 | `light-sand` | `#E6DCCB` | Labels and subtitles on dark |
 
+### Title color: Black Cherry
+`black-cherry #400F0B` is the first title line on ivory cards and carousels, with lacquer red (or persimmon on infographics) for the italic second line. Never on black. Contrast on ivory 15.0:1.
+
+### Infographic pair: Persimmon + Blue-teal
+Only for charts, language families and language bubbles. Never on banners, covers or the logo.
+
+| Token | On ivory | On black | Role |
+|---|---|---|---|
+| `persimmon` | `#C93A14` (4.7:1) | `#E8602F` (5.7:1) | Latin side: French, Spanish |
+| `blue-teal` | `#007E9E` (4.3:1) | `#1E9DBA` (6.1:1) | Germanic side: English, German |
+| `gold` | shapes only | `#D9B262` | Bengali and the Indo-Aryan side; my own languages in a family tree |
+
+- **Language bubbles** (three languages side by side): *español* persimmon, *français* gold with black letters, *English* blue-teal. Large italic serif only.
+
 ### Reserve color: Seal Blue
 The primary colors are **lacquer red, gold and black**, on ivory. Seal Blue is kept ready for when a piece needs a change of air. It is not part of the everyday set.
 
@@ -206,7 +227,7 @@ The primary colors are **lacquer red, gold and black**, on ivory. Seal Blue is k
 - **Lacquer red on light, gold on dark.** Never gold text on paper (fails contrast), never lacquer red on near-black.
 - Text on lacquer red = white or paper. Text on gold = near-black.
 - Contrast on paper: ink 18:1 · warm-grey 6.9:1 · lacquer red 6.5:1. Gold on near-black 9.8:1. White on lacquer red 7.1:1.
-- Languages are distinguished by **type, not color**: the active code in lacquer red/gold, the others in warm grey/light-sand. No per-language rainbow, no flags.
+- Languages are distinguished by **type, not color**: the active code in lacquer red/gold, the others in warm grey/light-sand. No per-language rainbow, no flags. The one exception is the infographic pair above, for charts, family trees and language bubbles.
 
 ---
 
@@ -264,7 +285,7 @@ Shall we go?                     ← Space Grotesk 300, muted
 | TikTok / Reels / Shorts | 9:16 | 1080×1920 | Text within y 220–1500, x 72–940 |
 | 𝕏 video (long-form) | 16:9 | 1920×1080 | Burned-in subtitles; languages line top-left |
 | 𝕏 image / thread header | 16:9 or 4:5 | 1600×900 / 1080×1350 | Hook ≤ 7 words |
-| LinkedIn carousel (PDF) | 4:5 | 1080×1350 | 80 px margins, counter top-right, paper ground |
+| Carousel (Instagram, TikTok, LinkedIn PDF) | 4:5 | 2160×2700 | 96 px margins on the 1080 grid, black and ivory pages mixed; rules in §10 |
 | LinkedIn single image / video | 1:1 or 4:5 | 1200×1200 / 1080×1350 | Credential strip allowed |
 | Instagram / Facebook feed | 4:5 | 1080×1350 | Grid crop 1080×1080 centred |
 | Instagram / Facebook story | 9:16 | 1080×1920 | Top 250 / bottom 340 clear |
@@ -275,7 +296,7 @@ Shall we go?                     ← Space Grotesk 300, muted
 
 ### Platform tone
 - **𝕏:** hook-first, near-black image or raw video, threads with a mono `THREAD · 01/12` header.
-- **LinkedIn:** paper ground, editorial trio in carousels, credentials and outcomes.
+- **LinkedIn:** the same carousels as a PDF, with formal photos (head and shoulders), credentials and outcomes.
 - **Meta:** Reels-first with near-black covers; saveable paper carousels.
 - **TikTok:** native feel; only the lower third + languages line, no heavy frames.
 - **YouTube:** cinematic near-black thumbnails, gold numbers, serif titles.
@@ -305,6 +326,8 @@ Shall we go?                     ← Space Grotesk 300, muted
 - **Languages line** — JetBrains Mono 400, tracking 0.42em, `ENG | FRA | ESP | DEU`; warm grey / light-sand, active code lacquer red / gold.
 - **Hook card** — Instrument Serif, ≤ 9 words, one italic word, 3 px accent underline.
 - **Translation Stack** — §6.
+- **Carousel** — first line ivory on black / black cherry on ivory, italic second line gold / lacquer red. One idea and one simple picture per page. Full logo + brand name on the first and last page only; the small gold logo bottom right on the pages between. At most 20 pages (Instagram). Sources printed small at the bottom; no Wikipedia.
+- **Carousel files** — JPEG, sRGB, 2160×2700, under 8 MB, named `Carousel N Title Page 1.jpg` (no dashes, no zero before the number), one folder per carousel, plus one PDF for LinkedIn.
 - **Phrase card** — 1080×1350 paper; one phrase in up to 4 languages separated by sand hairlines, mono code beside each.
 - **Day counter** — `DAY` in mono + number in Instrument Serif 200 px, ink.
 - **Lower third** — near-black at 88%, 4 px radius, languages line + spoken line (serif) + translation (Space Grotesk 300); 220 ms rise, 150 ms fade.
@@ -320,6 +343,7 @@ Shall we go?                     ← Space Grotesk 300, muted
 
 - **Photography:** natural light, warm grade (lift shadows toward `#25221D`, highlights toward `#FBF6EC`), real places, real people mid-sentence.
 - **Thumbnails:** one face, readable expression, ≤ 4 words in Instrument Serif, gold accent on near-black or darkened footage (45% near-black overlay).
+- **Photos in carousels:** fade slowly into the black page. No hard crops, cut-out shapes, outlines or halos. Old family photos stay natural: no sharpening, no AI faces. Use own or freely licensed photos only, and crop out anyone who has not agreed.
 - **Icons:** 1.5 px stroke, square-ish caps, ink or warm grey. No emoji in designed graphics.
 - **Motion:** calm and precise, 150–320 ms ease-out; serif lines fade-rise word by word; accent underline draws left → right.
 - **Avoid:** saturated brights, neon, gradients, glitter, clip-art globes, flags as wallpaper, rounded "app" cards.
